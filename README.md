@@ -11,6 +11,10 @@
 
 ## Files
 
+本轮更新（2026-12-30）：补齐 MirroS / AgentGarten 15 位论文作者及可核验个人背景，加入 EmbodiVerse、SeedWorld 官方预览、Echo-Infinity 和 LingBot 新检查点；新增按团队整理的社媒核验表。详情与检索边界见 [更新记录](RESEARCH_UPDATE_2026-12-30.md)。
+
+本轮仅更新本地文件，未 commit、push 或发布。使用 GitHub Desktop 手动上传的步骤见 [发布说明](GITHUB_RELEASE.md)。
+
 - `outputs/world-model-talent-map.html`: standalone page for sharing or hosting.
 - `work/world-model-talent-map-expanded.html`: editable source fragment.
 - `work/check-html.cjs`: syntax and structure validation.
