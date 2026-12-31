@@ -11,6 +11,20 @@
 - [Echo GitHub 组织](https://github.com/Echo-Team-Joy-Future-Academy-JD)：补 Echo-Infinity；未公开组织成员，不能反推员工名单。
 - HappyOyster 1.5 / Adventure：本轮仅获得二手报道线索，功能/指标继续待核；空间记忆列相邻能力。
 
+## 本轮新增：路线与国际/中国项目
+
+这次更新是在原网页的数据结构上加节点，没有把另一份 HTML 合并进来。公司/项目介绍链接到官方产品页、官方论文或代码；项目个人 roster 未公开的条目维持“未公开”，不从作者姓名推断雇佣、岗位、国籍或具体分工。
+
+- [Google DeepMind Genie 3](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/)：交互式可探索环境研究预览；官方指标和限制按原文表述，不视为通用开放 API。
+- [NVIDIA Cosmos](https://www.nvidia.com/en-us/ai/cosmos/)：面向 Physical AI 的多组件世界基础模型与数据/训练平台；分开看模型、工具、许可和硬件工作流。
+- [Meta V-JEPA 2](https://arxiv.org/abs/2506.09985)：潜空间视频预测与物理理解路线；和逐帧渲染的可玩世界模型分开比较。
+- [腾讯 HY-World 2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0)：空间重建/生成路线，涉及可导航 3DGS 与 mesh 世界表示；许可证按组件核验。
+- [Seedleap Zing-0.5](https://arxiv.org/abs/2609.17909)：因果自回归、动作/文本交互的开源研究节点；性能需绑定论文实验配置。
+- [爱诗科技 PixVerse R1](https://aishiai.com/about)：公司与公开报道中的实时交互世界模型产品方向；性能宣传不作为独立复测，个人研发名单未公开。
+- [Wayve GAIA-2](https://wayve.ai/thinking/gaia-2/)：面向自动驾驶训练、验证与长尾场景研究的世界模拟路线；生成场景不等同安全认证或真实道路验证。
+
+应用流派从 4 类扩展为 7 类：新增“潜空间预测与物理世界理解”“自动驾驶与场景仿真”“代码世界与智能体训练”。评估上补充区分：生成像素 vs. 预测潜表征、空间资产 vs. 可玩环境、场景模拟 vs. 真实闭环、世界生成器 vs. 智能体本身。新增项目的可核验公开人才信息目前不足以安全扩展 roster，后续若有论文作者主页、官方技术分享或明确人员页面，再逐项补充。
+
 ## 人才
 
 [AgentGarten arXiv v2](https://arxiv.org/abs/2610.12374) 共 15 位作者，补入此前漏列的 Chengyang Li。论文关联、当前任职、个人具体贡献分别判断。

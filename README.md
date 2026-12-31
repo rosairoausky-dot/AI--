@@ -11,7 +11,7 @@
 
 ## Files
 
-本轮更新（2026-12-30）：补齐 MirroS / AgentGarten 15 位论文作者及可核验个人背景，加入 EmbodiVerse、SeedWorld 官方预览、Echo-Infinity 和 LingBot 新检查点；新增按团队整理的社媒核验表。详情与检索边界见 [更新记录](RESEARCH_UPDATE_2026-12-30.md)。
+本轮更新（2026-12-30）：在原人才地图页面继续扩充 7 个研究/产品节点（Genie 3、Cosmos、V-JEPA 2、HY-World 2.0、Zing-0.5、PixVerse R1、GAIA-2），将应用流派扩展到 7 类，并补充技术边界、产品入口和评测关注点；同时保留 MirroS / AgentGarten、EmbodiVerse、SeedWorld、Echo-Infinity、LingBot 与社媒核验内容。详情与证据边界见 [更新记录](RESEARCH_UPDATE_2026-12-30.md)。
 
 本轮仅更新本地文件，未 commit、push 或发布。使用 GitHub Desktop 手动上传的步骤见 [发布说明](GITHUB_RELEASE.md)。
 
